@@ -7,4 +7,4 @@ kind: Kustomization
 images:
 - name: controller
   newName: ghcr.io/pl4nty/cloudflare-kubernetes-gateway
-  newTag: v0.10.2 # x-release-please-version
+  newTag: v0.10.2@sha256:0bf358f68d2bda04cfc065a20e0bb6e1e0bd0c6123b01ae24364b4ad3000a1f2 # x-release-please-version
