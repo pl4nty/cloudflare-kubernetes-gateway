@@ -79,7 +79,7 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ github.token }}
-      - uses: ko-build/setup-ko@v0.10
+      - uses: ko-build/setup-ko@61b4d1d396f5b2e7d6bb6fefdce3dc38d1a13445 # v0.10
         env:
           KO_DOCKER_REPO: ${{ steps.image_tag.outputs.IMAGE_NAME }}
       - name: Build and push image
