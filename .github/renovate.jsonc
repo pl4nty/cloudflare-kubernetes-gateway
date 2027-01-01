@@ -84,7 +84,10 @@
       "addLabels": [
         "ci/automerge"
       ],
-      "automerge": true
+      "automerge": true,
+      "schedule": [
+        "on friday"
+      ]
     },
     {
       "matchManagers": [
