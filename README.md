@@ -1,4 +1,4 @@
-<!-- SPDX-FileCopyrightText: 2023-2026 Tom Plant, Elias Elwyn, and contributors -->
+<!-- SPDX-FileCopyrightText: 2023-2027 Tom Plant, Elias Elwyn, and contributors -->
 <!-- SPDX-License-Identifier: MIT -->
 # Cloudflare Kubernetes Gateway
 
@@ -221,6 +221,6 @@ See also:
 
 ## License
 
-Copyright (c) 2023-2026 Tom Plant, Elias Elwyn, and contributors, [MIT License](./LICENSES/MIT.txt).
+Copyright (c) 2023-2027 Tom Plant, Elias Elwyn, and contributors, [MIT License](./LICENSES/MIT.txt).
 
 This project is compliant with [REUSE v3.3](https://reuse.software/spec-3.3/).
