@@ -2,6 +2,39 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Changelog
 
+## [0.10.3](https://github.com/pl4nty/cloudflare-kubernetes-gateway/compare/v0.10.2...v0.10.3) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update gateway api to v1.7.0 ([#432](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/432)) ([b2284de](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/b2284decdb8405731a6591fe4369b49ca9340934))
+* **deps:** update gateway api to v1.7.1 ([#476](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/476)) ([8855f25](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/8855f25fc011fb02df06c6101db9d4821f055e18))
+* **deps:** update module github.com/cloudflare/cloudflare-go/v7 to v7.13.1 ([#423](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/423)) ([f10ae4c](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/f10ae4c5472781d220d9ac8260a4baaabd43e1c0))
+* **deps:** update module github.com/cloudflare/cloudflare-go/v7 to v7.14.0 ([#442](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/442)) ([266712d](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/266712d9bbec3dc815270e79f8aae93f6395ed6f))
+* **deps:** update module github.com/cloudflare/cloudflare-go/v7 to v7.15.0 ([#444](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/444)) ([ca8f0f2](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/ca8f0f2007acb2d3d6d16a3fac050a4950f877bc))
+* **deps:** update module github.com/cloudflare/cloudflare-go/v7 to v7.16.0 ([#458](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/458)) ([5086c3e](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/5086c3e38218d02faadeebfeb56f70a895e8fad8))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.34.0 ([#435](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/435)) ([506f29a](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/506f29a4b2e3fe1af26b0a95a91d78d83fbfdf72))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#457](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/457)) ([719ad14](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/719ad14cfd5cf01ab9f2e24e3dde23c0f9c5280e))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.36.0 ([#463](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/463)) ([56642df](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/56642dff70e32ee35672d35245196a1ca5d1c435))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.37.0 ([#468](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/468)) ([ece1b39](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/ece1b396220d08161f7ccbda4b674a93794639a9))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.38.0 ([#472](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/472)) ([b872c1c](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/b872c1c48231729fd64fa60712295e6ef0efaa7a))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.39.0 ([#477](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/477)) ([e43227a](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/e43227a148b02e54aca2e05e4c74d30b5864e460))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.39.1 ([#481](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/481)) ([ca8fb34](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/ca8fb34e23faa2db18c509a625db5442106a3d96))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.40.0 ([#484](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/484)) ([2afb99f](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/2afb99f196d104e6b2ab59d850038b27e50d5248))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.40.1 ([#485](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/485)) ([9aaff60](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/9aaff604d9cf385993b56bd63f2deb270b17f975))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.40.2 ([#487](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/487)) ([ea53b1b](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/ea53b1bd11285e22ae82e9f129e394ca1a123627))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.40.3 ([#489](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/489)) ([f626330](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/f6263304d4aaa3567ceb86065cf91b032c0df42f))
+* **deps:** update module github.com/onsi/gomega to v1.45.0 ([#464](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/464)) ([dbdcd10](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/dbdcd10d02fe7c13a5b59c3840e41c081712983b))
+* **deps:** update module github.com/onsi/gomega to v1.45.1 ([#471](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/471)) ([3db2775](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/3db2775ab1015317f276cf9fc807e22145c53358))
+* **deps:** update module github.com/onsi/gomega to v1.46.0 ([#473](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/473)) ([e329456](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/e329456b9bd62c9465138ec7dd803cd8aa9f1553))
+* **deps:** update module github.com/onsi/gomega to v1.47.0 ([#478](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/478)) ([5740d08](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/5740d08db7c7b52001e968005d8470d6c3a1cd61))
+* **deps:** update module github.com/onsi/gomega to v1.47.1 ([#480](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/480)) ([81f49eb](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/81f49ebe0c1fb7a71d6d1e0edfb9c034ff772df0))
+* **deps:** update module github.com/onsi/gomega to v1.47.2 ([#483](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/483)) ([06b7324](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/06b73247f12bb7a04ba3f46c7cd36851df8b2004))
+* **deps:** update module github.com/onsi/gomega to v1.47.3 ([#486](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/486)) ([d6640b3](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/d6640b3b49c140ad99624028523c67931c713bd4))
+* **deps:** update module github.com/onsi/gomega to v1.47.4 ([#488](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/488)) ([1a51a5e](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/1a51a5eac7c7bf02789eb65d8fb8db3e666e877e))
+* **deps:** update module github.com/onsi/gomega to v1.47.5 ([#490](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/490)) ([996b2d0](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/996b2d0c87edf4a2a13e643108d62bb398fc6791))
+* **deps:** update module sigs.k8s.io/controller-runtime to v0.25.3 ([#447](https://github.com/pl4nty/cloudflare-kubernetes-gateway/issues/447)) ([7ffbdd9](https://github.com/pl4nty/cloudflare-kubernetes-gateway/commit/7ffbdd963e1d1bdd25624cf007453628f82db899))
+
 ## [0.10.2](https://github.com/pl4nty/cloudflare-kubernetes-gateway/compare/v0.10.1...v0.10.2) (2026-10-27)
 
 
